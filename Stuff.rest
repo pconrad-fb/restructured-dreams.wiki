@@ -1,0 +1,1 @@
+Also, when you start a new page, it defaults to Markdown. Can you mix and match? And how do you do a link?
