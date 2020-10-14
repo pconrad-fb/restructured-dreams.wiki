@@ -1,1 +1,6 @@
 Also, when you start a new page, it defaults to Markdown. Can you mix and match? And how do you do a link?
+
+A sentence with links to `Wikipedia`_ and the `Home`_.
+
+.. _Wikipedia: https://www.wikipedia.org/
+.. _Home: home
